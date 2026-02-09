@@ -1,0 +1,7 @@
+displayName = Open Chinese
+author = Cfh
+version = 0.1
+weakReferences = EvilPylon, ExtraLoadouts, Munchies, Munchies_CalamityAddon
+translationMod = true
+side = Client
+sortAfter = EvilPylon, ExtraLoadouts, Munchies, Munchies_CalamityAddon

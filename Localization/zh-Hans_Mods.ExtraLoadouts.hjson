@@ -1,0 +1,160 @@
+Configs: {
+	LoadoutsConfig: {
+		DisplayName: 额外配装
+
+		ExtraLoadouts: {
+			Label: 最大额外配装数
+			Tooltip: 你可以访问多少额外配装栏。
+		}
+
+		DollsSecondaryMaterial: {
+			Label: 配装巫毒娃娃次要材料
+			Tooltip: ""
+		}
+	}
+
+	DollsMaterial: {
+		Tooltip: ""
+		FallenStar.Label: 坠落之星
+		AnyGoldBar.Label: 任意金锭
+		AnyDemoniteBar.Label: 任意邪恶锭
+		AnyShadowScale.Label: 暗影鳞片或组织样本
+		BeeWax.Label: 蜂蜡
+		Bone.Label: 骨头
+		AnySoul.Label: 任意魂
+		HallowedBar.Label: 神圣锭
+		ChlorophyteBar.Label: 叶绿锭
+	}
+}
+
+GUI: {
+	Loadout4: 配装4
+	Loadout5: 配装5
+	Loadout6: 配装6
+	Loadout7: 配装7
+	Loadout8: 配装8
+	Loadout9: 配装9
+	DisabledButOccupied:
+		'''
+		此配装在 mod 的配置中被禁用，但它仍然包含物品！
+		它将保持可访问状态，直到所有物品都从中移除。
+		'''
+}
+
+RecipeConditions: {
+	ExtraLoadoutVoodooDoll1: 至少在额外配装配置中启用一个额外配装
+	ExtraLoadoutVoodooDoll2: 至少在额外配装配置中启用两个额外配装
+	ExtraLoadoutVoodooDoll3: 至少在额外配装配置中启用三个额外配装
+}
+
+CommonItemTooltips.LoadoutVoodooDollCurrentlyCopying: 当前正在复制：{0}
+
+Items: {
+	LoadoutVoodooDoll1: {
+		DisplayName: 配装巫毒娃娃1
+		Tooltip:
+			'''
+			将配装1中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll2: {
+		DisplayName: 配装巫毒娃娃2
+		Tooltip:
+			'''
+			将配装2中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll3: {
+		DisplayName: 配装巫毒娃娃3
+		Tooltip:
+			'''
+			将配装3中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll4: {
+		DisplayName: 配装巫毒娃娃4
+		Tooltip:
+			'''
+			将配装4中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll5: {
+		DisplayName: 配装巫毒娃娃5
+		Tooltip:
+			'''
+			将配装5中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll6: {
+		DisplayName: 配装巫毒娃娃6
+		Tooltip:
+			'''
+			将配装6中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll7: {
+		DisplayName: 配装巫毒娃娃7
+		Tooltip:
+			'''
+			将配装7中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll8: {
+		DisplayName: 配装巫毒娃娃8
+		Tooltip:
+			'''
+			将配装8中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+
+	LoadoutVoodooDoll9: {
+		DisplayName: 配装巫毒娃娃9
+		Tooltip:
+			'''
+			将配装9中的同一插槽的饰品效果复制到当前配装中
+			无法复制当前配装中也装备的饰品的效果
+			无法复制其他配装巫毒娃娃
+			'''
+	}
+}
+
+Misc.LoadoutVoodooDollCopyingNothing: 无饰品
+
+RecipeGroup: {
+	AnyGoldBar: 任何金锭
+	AnyDemoniteBar: 任何邪恶锭
+	AnyShadowScale: 暗影鳞片或组织样本
+	AnySoul: 任何魂
+}
+
+Keybinds: {
+	SwapToLoadout4.DisplayName: 配装4
+	SwapToLoadout5.DisplayName: 配装5
+	SwapToLoadout6.DisplayName: 配装6
+	SwapToLoadout7.DisplayName: 配装7
+	SwapToLoadout8.DisplayName: 配装8
+	SwapToLoadout9.DisplayName: 配装9
+}

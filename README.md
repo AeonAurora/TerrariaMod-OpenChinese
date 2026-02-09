@@ -1,0 +1,1 @@
+Add chinese translation of EvilPylon, ExtraLoadouts, Munchies, Munchies_CalamityAddon.

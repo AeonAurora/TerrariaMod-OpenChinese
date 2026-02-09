@@ -1,0 +1,18 @@
+Acquisition: {
+	BloodOrange: 由10个血珠和5个生命果、5个力量之魂、5个视域之魂和5个恐惧之魂合成
+	MiracleFruit: 由12个生命碎片和5个生命果、5个生命合金和5个猎捕花苞合成
+	Elderberry: 由5个生命果、20个浊火精华、10个龙蒿锭和10个神圣晶石合成
+	Dragonfruit: 由15个日耀碎片、1个化神魂精、5个生命果和5个龙魂碎片合成
+	EnchantedStarfish: 10%的几率在地表夜晚钓鱼获得
+	CometShard: 由50个凋星微尘、10个陨石锭和10个坠落之星合成
+	EtherealCore: 由25个炫星锭、20个星云碎片和20个坠落之星合成
+	PhantomHeart: 由25个灵质和5个毁灭之灵合成
+	MushroomPlasmaRoot: 在复仇模式及以上中，掉落自菌生蟹
+	InfernalBlood: 在复仇模式及以上中，掉落自毁灭魔像
+	RedLightningContainer: 在复仇模式及以上中，掉落自痴愚金龙
+	ElectrolyteGelPack: 在复仇模式及以上中，掉落自史莱姆之神
+	StarlightFuelCell: 在复仇模式及以上中，掉落自白金星舰
+	Ectoheart: 在复仇模式及以上中，掉落自噬魂幽花
+	CelestialOnion: 掉落自月亮领主
+	DragonFruit: Mods.Munchies_CalamityAddon.Acquisition.DragonFruit
+}
